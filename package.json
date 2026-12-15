@@ -1,20 +1,16 @@
 {
-  "name": "movie-watchlist-starter",
+  "name": "course-api",
   "version": "1.0.0",
+  "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "vite"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "devDependencies": {
-    "vite": "^8.3.5"
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2"
   }
 }
